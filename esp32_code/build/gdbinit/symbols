@@ -1,0 +1,9 @@
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file C:/Users/shubh/OneDrive/Pictures/Embedded/ESP32/Workspace/hello_world/build/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file C:/Users/shubh/OneDrive/Pictures/Embedded/ESP32/Workspace/hello_world/build/hello_world.elf
